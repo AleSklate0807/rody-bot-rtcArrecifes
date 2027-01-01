@@ -2,20 +2,20 @@
 -r requirements.txt
 
 # Servidor local para desarrollo
-uvicorn[standard]>=0.54.0
+uvicorn[standard]>=0.58.0
 
 # Testing
 pytest>=9.2.0
 pytest-asyncio>=1.5.0
-pytest-httpx>=0.36.2
+pytest-httpx>=1.0.0
 
 # Calidad de código
-black>=26.10.1
-ruff>=0.17.4
+black>=26.12.0
+ruff>=0.17.8
 
 # Variables de entorno en desarrollo
-python-dotenv>=1.2.4
+python-dotenv>=1.2.5
 
 # Ingesta de PDFs (solo para el script de administración)
-PyMuPDF>=2.1
+PyMuPDF>=2.3
 
